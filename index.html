@@ -567,6 +567,8 @@
             </div>
 
             <div id="tabs" class="flex flex-wrap justify-center gap-2 md:gap-4 mb-8 border-b border-slate-200 pb-4">
+                <button data-target="walmart"
+                    class="tab-btn px-4 py-2 text-sm md:text-base rounded-lg border-2 border-transparent transition-colors duration-300 hover:bg-teal-50 hover:text-teal-700">Walmart</button>
                 <button data-target="cognizant"
                     class="tab-btn px-4 py-2 text-sm md:text-base rounded-lg border-2 border-transparent transition-colors duration-300 hover:bg-teal-50 hover:text-teal-700">Cognizant</button>
                 <button data-target="flexton2"
@@ -580,63 +582,140 @@
             </div>
 
             <div id="content" class="space-y-6">
-                <section id="cognizant" class="content-section hidden">
+                <section id="walmart" class="content-section hidden">
                     <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg border border-slate-200">
-                        <div class="flex flex-col md:flex-row justify-between md:items-center">
+                        <div class="flex flex-col md:flex-row justify-between md:items-center mb-6">
                             <div>
-                                <h3 class="text-2xl font-bold text-teal-700">Cognizant Technology Solutions</h3>
-                                <p class="text-lg text-slate-600">Sr. Associate Projects</p>
+                                <h3 class="text-2xl font-bold text-teal-700">Walmart Global Tech</h3>
+                                <p class="text-lg text-slate-600">Senior Software Engineer</p>
                             </div>
                             <div class="text-md text-slate-500 mt-2 md:mt-0 text-left md:text-right">
-                                <p>Sep 2024 - Present</p>
+                                <p>Sept 2025 - Present</p>
                                 <p>Bengaluru, India</p>
                             </div>
                         </div>
+                        <ul class="space-y-3 text-slate-700">
+                            <li class="flex items-start">
+                                <span class="text-teal-600 mr-3 font-bold">•</span>
+                                <span>Developing AI-powered solutions for international markets (Mexico, Canada) to enhance customer data accuracy.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-teal-600 mr-3 font-bold">•</span>
+                                <span>Spearheading R&D for a Spanish address deduplication system, overcoming limitations in existing ML models.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-teal-600 mr-3 font-bold">•</span>
+                                <span>Optimizing 'kitt.yml' configurations and monitoring canary deployment metrics for the Colony service.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section id="cognizant" class="content-section hidden">
+                    <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg border border-slate-200">
+                        <div class="flex flex-col md:flex-row justify-between md:items-center mb-6">
+                            <div>
+                                <h3 class="text-2xl font-bold text-teal-700">American Express (via Cognizant)</h3>
+                                <p class="text-lg text-slate-600">Engineer-2</p>
+                            </div>
+                            <div class="text-md text-slate-500 mt-2 md:mt-0 text-left md:text-right">
+                                <p>Sept 2024 - Sept 2025</p>
+                                <p>Bengaluru, India</p>
+                            </div>
+                        </div>
+                        <ul class="space-y-3 text-slate-700">
+                            <li class="flex items-start">
+                                <span class="text-teal-600 mr-3 font-bold">•</span>
+                                <span>Architected a scalable backend solution extracting 200M+ transaction records, enhancing throughput by 40%.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-teal-600 mr-3 font-bold">•</span>
+                                <span>Designed an end-to-end Golang data pipeline using goroutines and ants pool, increasing efficiency by 30%.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-teal-600 mr-3 font-bold">•</span>
+                                <span>Reduced PostgreSQL query times by 25% using CTEs and optimized batch operations (pgxpool).</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-teal-600 mr-3 font-bold">•</span>
+                                <span>Deployed on OpenShift with integrated observability (Grafana, Splunk) and GitHub Actions CI/CD.</span>
+                            </li>
+                        </ul>
                     </div>
                 </section>
 
                 <section id="flexton2" class="content-section hidden">
                     <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg border border-slate-200">
-                        <div class="flex flex-col md:flex-row justify-between md:items-center">
+                        <div class="flex flex-col md:flex-row justify-between md:items-center mb-6">
                             <div>
                                 <h3 class="text-2xl font-bold text-teal-700">Flexton Inc.</h3>
-                                <p class="text-lg text-slate-600">Lead Technical Trainer & Interviewer</p>
+                                <p class="text-lg text-slate-600">Software Developer / Lead Technical Trainer</p>
                             </div>
                             <div class="text-md text-slate-500 mt-2 md:mt-0 text-left md:text-right">
-                                <p>Jul 2023 - Sep 2024</p>
-                                <p>Remote / Bhopal, India</p>
+                                <p>July 2023 - Sept 2024</p>
+                                <p>Bhopal, India</p>
                             </div>
                         </div>
+                        <ul class="space-y-3 text-slate-700">
+                            <li class="flex items-start">
+                                <span class="text-teal-600 mr-3 font-bold">•</span>
+                                <span>Automated attendance tracking for 80+ employees using a custom Golang and MongoDB system on AWS K8s.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-teal-600 mr-3 font-bold">•</span>
+                                <span>Designed a Candidate Feedback Database using Rust (Axum, Tokio), achieving a 15% faster feedback loop.</span>
+                            </li>
+                        </ul>
                     </div>
                 </section>
 
                 <section id="amdocs" class="content-section hidden">
                     <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg border border-slate-200">
-                        <div class="flex flex-col md:flex-row justify-between md:items-center">
+                        <div class="flex flex-col md:flex-row justify-between md:items-center mb-6">
                             <div>
                                 <h3 class="text-2xl font-bold text-teal-700">Amdocs Inc.</h3>
                                 <p class="text-lg text-slate-600">Software Developer</p>
                             </div>
                             <div class="text-md text-slate-500 mt-2 md:mt-0 text-left md:text-right">
-                                <p>Jun 2021 - Apr 2023</p>
+                                <p>June 2021 - April 2023</p>
                                 <p>Pune, India</p>
                             </div>
                         </div>
+                        <ul class="space-y-3 text-slate-700">
+                            <li class="flex items-start">
+                                <span class="text-teal-600 mr-3 font-bold">•</span>
+                                <span>Migrated monolithic microservices to Docker/Kubernetes, reducing deployment times by 50%.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-teal-600 mr-3 font-bold">•</span>
+                                <span>Developed REST APIs and Activiti BPM workflows using Java 8, Spring Boot, and Kafka.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-teal-600 mr-3 font-bold">•</span>
+                                <span>Implemented role-based API authorization and performed extensive integration testing.</span>
+                            </li>
+                        </ul>
                     </div>
                 </section>
 
                 <section id="flexton1" class="content-section hidden">
                     <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg border border-slate-200">
-                        <div class="flex flex-col md:flex-row justify-between md:items-center">
+                        <div class="flex flex-col md:flex-row justify-between md:items-center mb-6">
                             <div>
                                 <h3 class="text-2xl font-bold text-teal-700">Flexton Inc.</h3>
                                 <p class="text-lg text-slate-600">Technical Trainer</p>
                             </div>
                             <div class="text-md text-slate-500 mt-2 md:mt-0 text-left md:text-right">
-                                <p>Apr 2018 - Jun 2021</p>
+                                <p>April 2018 - June 2021</p>
                                 <p>Bhopal, India</p>
                             </div>
                         </div>
+                        <ul class="space-y-3 text-slate-700">
+                            <li class="flex items-start">
+                                <span class="text-teal-600 mr-3 font-bold">•</span>
+                                <span>Specialized in training developers on Java, Spring Boot, REST APIs, and Data Structures & Algorithms.</span>
+                            </li>
+                        </ul>
                     </div>
                 </section>
             </div>
@@ -648,50 +727,26 @@
             <h2 class="text-3xl font-bold text-slate-900 mb-6 text-center">Projects & Key Contributions</h2>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <div class="project-card bg-slate-50 p-6 rounded-lg shadow-sm" data-aos="zoom-in" data-aos-delay="100">
-                    <h3 class="text-xl font-bold text-teal-700 mb-3">🚀 Large-Scale Data Pipeline for a Financial
-                        Services Client</h3>
+                    <h3 class="text-xl font-bold text-teal-700 mb-3">🤖 AI-Powered Address Deduplication System</h3>
                     <ul class="list-disc list-inside space-y-2 text-slate-700">
-                        <li>Architected a scalable backend solution to extract and transform high-volume transaction
-                            data, supporting critical downstream processing and vendor integration.</li>
-                        <li>Implemented an end-to-end Golang data pipeline using goroutines, worker pools, and
-                            waitgroups for efficient parallel processing of millions of records.</li>
-                        <li>Utilized PostgreSQL with pgxpool/pgxbatch for high-throughput data access, designing
-                            optimized CTEs and batch operations.</li>
-                        <li>Deployed the solution on a secure OpenShift cloud platform, integrating observability tools
-                            (Grafana, Splunk) and extending CI/CD pipelines for automated delivery.</li>
+                        <li>Spearheading R&D for a Spanish address deduplication system at Walmart, overcoming limitations in existing ML models.</li>
+                        <li>Developing AI-powered solutions for international markets (Mexico, Canada) to enhance customer data accuracy.</li>
+                        <li>Working on advanced deduplication algorithms and ML model optimization.</li>
                     </ul>
                 </div>
                 <div class="project-card bg-slate-50 p-6 rounded-lg shadow-sm" data-aos="zoom-in" data-aos-delay="200">
-                    <h3 class="text-xl font-bold text-teal-700 mb-3">⚙️ Microservices & BPM Workflows for a Telecom
-                        Company</h3>
+                    <h3 class="text-xl font-bold text-teal-700 mb-3">🚀 Large-Scale Data Pipeline (200M+ Records)</h3>
                     <ul class="list-disc list-inside space-y-2 text-slate-700">
-                        <li>Developed and enhanced REST APIs and Activiti BPM workflows within a complex microservices
-                            architecture using Java, Spring Boot, React, and Kafka.</li>
-                        <li>Led customization of key features including product cloning, proposal management, and
-                            role-based API authorization.</li>
-                        <li>Drove the migration of microservices to containerized environments using Docker, Kubernetes,
-                            and Helm on an OpenShift platform.</li>
+                        <li>Architected a scalable backend solution extracting 200M+ transaction records, enhancing throughput by 40%.</li>
+                        <li>Designed an end-to-end Golang data pipeline using goroutines and ants pool, increasing efficiency by 30%.</li>
+                        <li>Reduced PostgreSQL query times by 25% using CTEs and optimized batch operations (pgxpool).</li>
+                        <li>Deployed on OpenShift with integrated observability (Grafana, Splunk) and GitHub Actions CI/CD.</li>
                     </ul>
                 </div>
                 <div class="project-card bg-slate-50 p-6 rounded-lg shadow-sm" data-aos="zoom-in" data-aos-delay="300">
                     <h3 class="text-xl font-bold text-teal-700 mb-3">⏰ Employee Attendance Management System</h3>
                     <ul class="list-disc list-inside space-y-2 text-slate-700">
-                        <li>Built a full-stack Attendance Management System using Golang, MongoDB, and a React frontend,
-                            deployed on AWS with Kubernetes.</li>
-                        <li>Designed and implemented secure REST APIs for core functionalities including user
-                            authentication, attendance tracking, and data retrieval.</li>
-                    </ul>
-                </div>
-                <div class="project-card bg-slate-50 p-6 rounded-lg shadow-sm" data-aos="zoom-in" data-aos-delay="400">
-                    <h3 class="text-xl font-bold text-teal-700 mb-3">🎓 Technical Training & Mentorship</h3>
-                    <ul class="list-disc list-inside space-y-2 text-slate-700">
-                        <li>As a Technical Screener and Trainer, developed curriculum and mentored junior developers in
-                            Java, JavaScript, React, Spring Boot, REST APIs, and DSA.</li>
-                        <li>Conducted technical interviews and provided constructive feedback to candidates, improving
-                            the quality of technical hiring.</li>
-                    </ul>
-                </div>
-            </div>
+                        <li>Automated attendance tracking for 80+ employees using a custom Golang and MongoDB system on AWS K8s.</li>\n                        <li>Built a full-stack system with Golang backend, MongoDB database, and React frontend.</li>\n                        <li>Deployed on AWS Kubernetes with secure REST APIs for authentication, tracking, and data retrieval.</li>\n                    </ul>\n                </div>\n                <div class=\"project-card bg-slate-50 p-6 rounded-lg shadow-sm\" data-aos=\"zoom-in\" data-aos-delay=\"400\">\n                    <h3 class=\"text-xl font-bold text-teal-700 mb-3\">🦀 Candidate Feedback Database (Rust)</h3>\n                    <ul class=\"list-disc list-inside space-y-2 text-slate-700\">\n                        <li>Designed a Candidate Feedback Database using Rust (Axum, Tokio), achieving a 15% faster feedback loop.</li>\n                        <li>Built high-performance async backend with modern Rust web framework.</li>\n                        <li>Optimized for low-latency feedback processing and data retrieval.</li>\n                    </ul>\n                </div>\n                <div class=\"project-card bg-slate-50 p-6 rounded-lg shadow-sm\" data-aos=\"zoom-in\" data-aos-delay=\"500\">\n                    <h3 class=\"text-xl font-bold text-teal-700 mb-3\">⚙️ Microservices & BPM Workflows</h3>\n                    <ul class=\"list-disc list-inside space-y-2 text-slate-700\">\n                        <li>Migrated monolithic microservices to Docker/Kubernetes, reducing deployment times by 50%.</li>\n                        <li>Developed REST APIs and Activiti BPM workflows using Java 8, Spring Boot, and Kafka.</li>\n                        <li>Implemented role-based API authorization and performed extensive integration testing.</li>\n                    </ul>\n                </div>\n                <div class=\"project-card bg-slate-50 p-6 rounded-lg shadow-sm\" data-aos=\"zoom-in\" data-aos-delay=\"600\">\n                    <h3 class=\"text-xl font-bold text-teal-700 mb-3\">🎓 Technical Training & Mentorship</h3>\n                    <ul class=\"list-disc list-inside space-y-2 text-slate-700\">\n                        <li>Specialized in training developers on Java, Spring Boot, REST APIs, and Data Structures & Algorithms.</li>\n                        <li>Conducted technical interviews and provided constructive feedback to candidates.</li>\n                        <li>Mentored 80+ junior developers on backend development best practices.</li>\n                    </ul>\n                </div>\n            </div>
         </section>
 
         <section id="certifications"
@@ -701,21 +756,23 @@
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <div>
                     <h3 class="text-xl font-semibold text-slate-800 mb-3">Certifications</h3>
-                    <ul class="list-disc list-inside space-y-2 text-slate-700">
-                        <li>Java Certification - HackerRank</li>
-                        <li>Problem Solving - HackerRank</li>
-                        <li>JavaScript - HackerRank</li>
-                        <li>Learning Solid Programming Principles</li>
-                        <li>Golang Certifications: Certificate, Design Patterns, REST API</li>
+                    <ul class="space-y-3 text-slate-700">
+                        <li><a href="https://www.hackerrank.com/certificates/39858507e5eb" target="_blank" class="text-teal-600 hover:underline">✓ HackerRank: Golang (Basic)</a></li>
+                        <li><a href="https://www.hackerrank.com/certificates/8d0f84e1160d" target="_blank" class="text-teal-600 hover:underline">✓ HackerRank: Java (Basic)</a></li>
+                        <li><a href="https://www.hackerrank.com/certificates/401177340b45" target="_blank" class="text-teal-600 hover:underline">✓ HackerRank: Problem Solving (Basic)</a></li>
+                        <li><a href="https://www.linkedin.com/learning/certificates/8d3a8c2bbacae646baba596b00d465634dba669fc940b3d842238c029d1a4f3c" target="_blank" class="text-teal-600 hover:underline">✓ LinkedIn Learning: Go Design Patterns</a></li>
+                        <li><a href="https://www.linkedin.com/learning/certificates/1ea3d816f84d3e73382628fbb67d16a6c77dd4f184af35c20b464b73e7eb7386" target="_blank" class="text-teal-600 hover:underline">✓ LinkedIn Learning: SOLID Programming Principles</a></li>
                     </ul>
                 </div>
                 <div>
                     <h3 class="text-xl font-semibold text-slate-800 mb-3">Coding Profiles & References</h3>
-                    <ul class="list-disc list-inside space-y-2 text-slate-700">
+                    <ul class="space-y-3 text-slate-700">
                         <li><a href="https://www.hackerrank.com/profile/at8109" target="_blank"
-                                class="text-teal-600 hover:underline">HackerRank Profile</a></li>
+                                class="text-teal-600 hover:underline">🔗 HackerRank Profile - Problem Solving</a></li>
                         <li><a href="https://leetcode.com/u/AbhayTiwariFlex/" target="_blank"
-                                class="text-teal-600 hover:underline">LeetCode Profile</a></li>
+                                class="text-teal-600 hover:underline">🔗 LeetCode Profile</a></li>
+                        <li><a href="https://www.linkedin.com/in/abhay-tiwari-7b6007161/" target="_blank"
+                                class="text-teal-600 hover:underline">🔗 LinkedIn Profile</a></li>
                         <li><strong>Professional references available upon request.</strong></li>
                     </ul>
                 </div>
@@ -900,7 +957,8 @@
                 { id: 'flexton1', name: 'Flexton Inc. (2018-2021)', start: '2018-04-02', end: '2021-06-04', color: 'rgba(13, 148, 136, 0.7)' },
                 { id: 'amdocs', name: 'Amdocs Inc.', start: '2021-06-03', end: '2023-04-28', color: 'rgba(15, 118, 110, 0.7)' },
                 { id: 'flexton2', name: 'Flexton Inc. (2023-2024)', start: '2023-07-10', end: '2024-09-06', color: 'rgba(13, 148, 136, 0.7)' },
-                { id: 'cognizant', name: 'Cognizant', start: '2024-09-10', end: '2025-09-12', color: 'rgba(4, 120, 87, 0.7)' },
+                { id: 'cognizant', name: 'American Express (Cognizant)', start: '2024-09-10', end: '2025-09-12', color: 'rgba(4, 120, 87, 0.7)' },
+                { id: 'walmart', name: 'Walmart Global Tech', start: '2025-09-15', end: '2026-01-26', color: 'rgba(0, 102, 51, 0.7)' },
             ];
 
             const tabsContainer = document.getElementById('tabs');
@@ -926,7 +984,7 @@
                 }
             });
 
-            showSection('cognizant');
+            showSection('walmart');
 
             const timelineCtx = document.getElementById('timelineChart').getContext('2d');
             const timelineChart = new Chart(timelineCtx, {
