@@ -248,7 +248,7 @@
     <!-- Header -->
     <header
         class="sticky top-0 z-50 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/85 dark:bg-slate-950/85 backdrop-blur-md">
-        <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between" aria-label="Primary">
+        <nav class="w-full px-4 sm:px-6 lg:px-10 xl:px-14 2xl:px-20 h-16 flex items-center justify-between" aria-label="Primary">
             <a href="#hero" class="flex items-center gap-2.5 shrink-0 whitespace-nowrap group focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded-lg">
                 <span
                     class="w-9 h-9 rounded-lg bg-gradient-to-br from-brand-600 to-cyan-600 text-white font-mono font-semibold text-sm flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
@@ -319,7 +319,7 @@
         </div>
     </header>
 
-    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-14 sm:space-y-20">
+    <main class="w-full px-4 sm:px-6 lg:px-10 xl:px-14 2xl:px-20 py-8 sm:py-12 space-y-14 sm:space-y-20">
 
         <!-- HERO -->
         <section id="hero"
@@ -330,7 +330,7 @@
             <div class="absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-cyan-400/15 dark:bg-cyan-500/10 blur-3xl pointer-events-none"
                 aria-hidden="true"></div>
 
-            <div class="relative px-6 py-12 sm:px-10 sm:py-16 lg:px-14 lg:py-20">
+            <div class="relative px-6 py-12 sm:px-10 sm:py-16 lg:px-14 xl:px-20 lg:py-20">
                 <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
                     <!-- Text column -->
                     <div class="lg:col-span-7 text-center lg:text-left order-2 lg:order-1">
@@ -351,7 +351,7 @@
                         </p>
 
                         <p
-                            class="mt-5 text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                            class="mt-5 text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-3xl mx-auto lg:mx-0">
                             Senior Software Engineer with <strong class="text-slate-900 dark:text-white font-semibold">8+ years</strong>
                             building backend platforms and distributed systems across enterprise retail, financial services, and telecom.
                             Focused on reliability, zero-trust security, cost efficiency, and AI developer tooling across
@@ -424,7 +424,7 @@
                                 class="relative p-2 rounded-3xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-lg">
                                 <img src="./WhatsApp%20Image%202025-07-17%20at%2010.04.39%20PM.jpeg"
                                     alt="Portrait of Abhay Tiwari, Senior Software Engineer"
-                                    class="w-56 h-64 sm:w-64 sm:h-72 lg:w-72 lg:h-80 rounded-2xl object-cover object-top">
+                                    class="w-56 h-64 sm:w-64 sm:h-72 lg:w-72 lg:h-80 xl:w-80 xl:h-96 rounded-2xl object-cover object-top">
                             </div>
                         </div>
                     </div>
@@ -905,7 +905,7 @@
                 </div>
             </div>
 
-            <div id="skillsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+            <div id="skillsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
             <p id="skillsEmpty" class="hidden text-center py-8 text-sm text-slate-500 dark:text-slate-400">
                 No matching skills found. <button type="button" id="clearSkillSearch" class="text-brand-600 dark:text-brand-400 font-semibold hover:underline">Clear filter</button>
             </p>
@@ -1031,62 +1031,66 @@
         <!-- CONTACT -->
         <section id="contact" data-reveal>
             <div
-                class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-slate-900 via-slate-900 to-brand-950 dark:from-slate-900 dark:via-slate-900 dark:to-brand-950 text-white p-8 sm:p-12 shadow-lg border border-slate-800">
-                <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-brand-500/20 blur-3xl pointer-events-none"
+                class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-slate-900 via-slate-900 to-brand-950 dark:from-slate-900 dark:via-slate-900 dark:to-brand-950 text-white p-8 sm:p-12 xl:p-16 shadow-lg border border-slate-800">
+                <div class="absolute -top-24 -right-24 w-80 h-80 rounded-full bg-brand-500/20 blur-3xl pointer-events-none"
                     aria-hidden="true"></div>
-                <div class="relative max-w-3xl">
-                    <p class="font-mono text-xs font-semibold uppercase tracking-widest text-brand-300">Get in Touch</p>
-                    <h2 class="mt-2 text-2xl sm:text-4xl font-bold tracking-tight">
-                        Let's build reliable, high-leverage systems together
-                    </h2>
-                    <p class="mt-3 text-sm sm:text-base text-slate-300 leading-relaxed">
-                        Open to conversations about backend platforms, distributed systems, AI developer tooling, architecture reviews, and Senior/Staff engineering opportunities.
-                    </p>
-
-                    <div class="mt-8 grid sm:grid-cols-2 gap-4">
-                        <!-- Email card with copy button -->
-                        <div class="flex items-center justify-between gap-3 p-4 rounded-2xl bg-white/5 border border-white/10">
-                            <div class="min-w-0">
-                                <p class="text-xs text-slate-400">Email</p>
-                                <a href="mailto:abhaytiwari8109@gmail.com"
-                                    class="text-sm font-medium text-white hover:text-brand-300 truncate block">
-                                    abhaytiwari8109@gmail.com
-                                </a>
-                            </div>
-                            <button type="button" id="copyEmailBtn" aria-label="Copy email address" title="Copy email"
-                                class="shrink-0 p-2 rounded-lg bg-white/10 hover:bg-white/20 text-brand-200 transition-colors no-print">
-                                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                                    <path stroke-linecap="round" stroke-linejoin="round"
-                                        d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
-                                </svg>
-                            </button>
-                        </div>
-
-                        <!-- Phone -->
-                        <div class="flex items-center justify-between gap-3 p-4 rounded-2xl bg-white/5 border border-white/10">
-                            <div>
-                                <p class="text-xs text-slate-400">Phone</p>
-                                <a href="tel:+917879404330" class="text-sm font-mono font-medium text-white hover:text-brand-300">
-                                    +91-7879404330
-                                </a>
-                            </div>
-                            <span class="text-xs text-slate-400 font-mono">Bengaluru, IN</span>
-                        </div>
+                <div class="relative grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                    <div class="lg:col-span-6">
+                        <p class="font-mono text-xs font-semibold uppercase tracking-widest text-brand-300">Get in Touch</p>
+                        <h2 class="mt-2 text-2xl sm:text-4xl font-bold tracking-tight">
+                            Let's build reliable, high-leverage systems together
+                        </h2>
+                        <p class="mt-3 text-sm sm:text-base text-slate-300 leading-relaxed max-w-2xl">
+                            Open to conversations about backend platforms, distributed systems, AI developer tooling, architecture reviews, and Senior/Staff engineering opportunities.
+                        </p>
                     </div>
 
-                    <div class="mt-6 flex flex-wrap gap-3">
-                        <a href="mailto:abhaytiwari8109@gmail.com"
-                            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-500 hover:bg-brand-400 text-slate-950 font-semibold text-sm transition-colors">
-                            Send an Email
-                        </a>
-                        <a href="https://www.linkedin.com/in/abhay-tiwari-7b6007161" target="_blank" rel="noopener noreferrer"
-                            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl border border-white/20 hover:bg-white/10 text-white font-semibold text-sm transition-colors">
-                            Connect on LinkedIn
-                        </a>
-                        <a href="https://github.com/at8109" target="_blank" rel="noopener noreferrer"
-                            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl border border-white/20 hover:bg-white/10 text-white font-semibold text-sm transition-colors">
-                            View GitHub
-                        </a>
+                    <div class="lg:col-span-6">
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <!-- Email card with copy button -->
+                            <div class="flex items-center justify-between gap-3 p-4 rounded-2xl bg-white/5 border border-white/10">
+                                <div class="min-w-0">
+                                    <p class="text-xs text-slate-400">Email</p>
+                                    <a href="mailto:abhaytiwari8109@gmail.com"
+                                        class="text-sm font-medium text-white hover:text-brand-300 truncate block">
+                                        abhaytiwari8109@gmail.com
+                                    </a>
+                                </div>
+                                <button type="button" id="copyEmailBtn" aria-label="Copy email address" title="Copy email"
+                                    class="shrink-0 p-2 rounded-lg bg-white/10 hover:bg-white/20 text-brand-200 transition-colors no-print">
+                                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                                    </svg>
+                                </button>
+                            </div>
+
+                            <!-- Phone -->
+                            <div class="flex items-center justify-between gap-3 p-4 rounded-2xl bg-white/5 border border-white/10">
+                                <div>
+                                    <p class="text-xs text-slate-400">Phone</p>
+                                    <a href="tel:+917879404330" class="text-sm font-mono font-medium text-white hover:text-brand-300">
+                                        +91-7879404330
+                                    </a>
+                                </div>
+                                <span class="text-xs text-slate-400 font-mono">Bengaluru, IN</span>
+                            </div>
+                        </div>
+
+                        <div class="mt-6 flex flex-wrap gap-3">
+                            <a href="mailto:abhaytiwari8109@gmail.com"
+                                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-500 hover:bg-brand-400 text-slate-950 font-semibold text-sm transition-colors">
+                                Send an Email
+                            </a>
+                            <a href="https://www.linkedin.com/in/abhay-tiwari-7b6007161" target="_blank" rel="noopener noreferrer"
+                                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl border border-white/20 hover:bg-white/10 text-white font-semibold text-sm transition-colors">
+                                Connect on LinkedIn
+                            </a>
+                            <a href="https://github.com/at8109" target="_blank" rel="noopener noreferrer"
+                                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl border border-white/20 hover:bg-white/10 text-white font-semibold text-sm transition-colors">
+                                View GitHub
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -1095,7 +1099,7 @@
 
     <!-- Footer -->
     <footer class="border-t border-slate-200 dark:border-slate-800 mt-12 py-8">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500 dark:text-slate-400">
+        <div class="w-full px-4 sm:px-6 lg:px-10 xl:px-14 2xl:px-20 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500 dark:text-slate-400">
             <p>© <span id="footerYear">2026</span> Abhay Tiwari. Built cleanly with HTML, Tailwind CSS &amp; Chart.js.</p>
             <div class="flex items-center gap-5">
                 <a href="#hero" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Back to top</a>
